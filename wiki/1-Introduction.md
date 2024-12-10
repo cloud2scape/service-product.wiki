@@ -32,8 +32,8 @@ service-product는 상품 관리를 위한 웹 서비스입니다. 사용자는 
 # 설계
 
 ## ERD
+![product](https://github.com/user-attachments/assets/b1d2bf18-ff6a-482f-a1a0-ef4b278c7379)
 
-![](/assets/images/product.png)
 
 ## 프로젝트 구조
 
